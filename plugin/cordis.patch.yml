@@ -1,0 +1,3 @@
+- insert:
+    - id: voice-player
+      name: '@local/dsh-voice-player'
